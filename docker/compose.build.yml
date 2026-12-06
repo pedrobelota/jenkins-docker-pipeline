@@ -1,0 +1,14 @@
+services:
+  build:
+    image: maven:3.9.9-eclipse-temurin-21
+    working_dir: /workspace
+    command: mvn --batch-mode --no-transfer-progress -Dmaven.test.skip=true clean package
+    volumes:
+      - ..:/workspace
+      - maven-build-cache:/root/.m2
+    environment:
+      MAVEN_OPTS: -Dfile.encoding=UTF-8
+
+volumes:
+  maven-build-cache:
+

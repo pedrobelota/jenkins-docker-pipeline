@@ -1,0 +1,16 @@
+package br.edu.portfolio;
+
+public final class TemperatureConverter {
+    private TemperatureConverter() {
+    }
+
+    public static double fahrenheitToCelsius(double fahrenheit) {
+        // Erro proposital para o cenário 2: falta o ponto e vírgula.
+        return (fahrenheit - 32.0) * 5.0 / 9.0
+    }
+
+    public static double celsiusToFahrenheit(double celsius) {
+        return celsius * 9.0 / 5.0 + 32.0;
+    }
+}
+
